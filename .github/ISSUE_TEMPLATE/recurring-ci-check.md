@@ -27,3 +27,7 @@ Before the run, record the expected score and a separate acceptance rule for eac
 ## Implementation choice
 
 Before proposing new scoring code for a recurring CI check, compare it with one maintained alternative. Cite the revision you evaluated or record why no suitable option fits. Choose the simplest option the team can verify.
+
+## Verdict check (optional)
+
+Which row or pair of rows settled the decision for this candidate? Cite the run IDs. If the evidence is insufficient, identify the missing observation.
