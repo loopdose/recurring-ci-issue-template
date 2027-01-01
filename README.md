@@ -2,6 +2,8 @@
 
 Use **Recurring CI check** to plan a repeatable check before writing a new scorer. Describe the inputs, the decision rule and the expected result. The assignee compares a maintained implementation with local code and records the revision evaluated or why the alternative does not fit.
 
+See the [MADR Confirmation example](examples/madr-confirmation.md#confirmation) for a routing release decision and the evidence to record for each queue.
+
 ## Create organization-wide defaults
 
 If your organization needs a new community health repository, open [Use this template](https://github.com/loopdose/recurring-ci-issue-template/generate). Choose your organization as owner, name the new repository `.github` and select **Public**. The resulting repository includes this README and [the issue template](.github/ISSUE_TEMPLATE/recurring-ci-check.md) on its default branch.
