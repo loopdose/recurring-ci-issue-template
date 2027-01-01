@@ -15,3 +15,7 @@ Copy the [template file](.github/ISSUE_TEMPLATE/recurring-ci-check.md) into `.gi
 In a different repository owned by the organization, open **Issues → New issue**. Use a repository with Issues enabled and without its own valid issue templates or issue template configuration. Choose **Recurring CI check**. The draft should contain **Decision to reproduce** and **Implementation choice**. Close the draft when the preview is enough.
 
 A repository with local templates or local issue template configuration uses its own chooser. To offer this option there, copy the same file alongside the existing templates. Future changes to the source repository must be reviewed separately by the adopting team. [GitHub's inheritance rules](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/creating-a-default-community-health-file)
+
+## License and reuse
+
+This template and its documentation are available under the [MIT License](LICENSE). When copying the Markdown into an existing repository, include the copyright and permission notice from this license with your copy. You can keep it alongside the template or in your existing third-party notices file.
