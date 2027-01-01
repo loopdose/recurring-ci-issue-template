@@ -10,6 +10,12 @@ If your organization needs a new community health repository, open [Use this tem
 
 Copy the [template file](.github/ISSUE_TEMPLATE/recurring-ci-check.md) into `.github/ISSUE_TEMPLATE/recurring-ci-check.md` on a branch of your organization's existing public `.github` repository. A maintainer can review the new file in a pull request. If that path already exists, compare the two files before making a change. Other templates can stay in place.
 
+## Use the record from an existing project
+
+Teams that document review practices in `CONTRIBUTING.md` can include the following paragraph. Adjust the destination folder to match the project.
+
+> Recurring audit decisions go in `audits/`. The [audit record](https://github.com/loopdose/recurring-ci-issue-template/blob/08f4db4567602788a2229a9143f6722a165b052f/.github/ISSUE_TEMPLATE/recurring-ci-check.md) covers expected and actual scores, failed checks and reruns. If you reuse it, keep its [MIT notice](https://github.com/loopdose/recurring-ci-issue-template/blob/08f4db4567602788a2229a9143f6722a165b052f/LICENSE) with the copy.
+
 ## Verify the issue chooser
 
 In a different repository owned by the organization, open **Issues → New issue**. Use a repository with Issues enabled and without its own valid issue templates or issue template configuration. Choose **Recurring CI check**. The draft should contain **Decision to reproduce** and **Implementation choice**. Close the draft when the preview is enough.
